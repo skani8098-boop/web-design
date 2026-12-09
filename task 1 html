@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+
+</head>
+<body>
+    <h1 style="color:red;background-color:black;padding: 20px; margin: 20px; " >hello world</h1>
+    <h2>Welcome to  my  website</h2>
+    <h3>About  Me</h3>
+    <img src="actor.jpeg" width="200px" title="img">
+    <video src="vijay song.mp4"  width="200px" title="image"></video>
+    <audio src="actor.jpeg" controls></audio>
+    <a href="https://en.wikipedia.org/wiki/C._Joseph_Vijay">vijay</a>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Numquam saepe quas voluptatem facilis odio ducimus dolore incidunt dignissimos. Recusandae tempora aliquam nemo fugit exercitationem blanditiis,<b> repudiandae explicabo </b>soluta reiciendis autem?</p>
+    <p>kanishka<strong>colour</strong>into the lorem</p>
+    <p><u>kanishka</u></p>
+    <p>hi<mark>kani</mark></p>
+    <p>2<sub>10</sub></p>
+    <small>kani</small><br>
+<strike>kani</strike>
+<ul ltype="disc">
+    <li>Home</li>
+    <li>About</li>
+    <li>product</li>
+    <ul>
+        <li>product 1</li>
+        <li>product 2</li>
+    </ul>
+</ul>
+</ul>
+<ol type="i">
+    <li>Home</li>
+    <li>About</li>
+    <li>product</li>
+    <ol type="a">
+        <li>product 1</li>
+        <li>product  2</li>
+    </ol>
+    </ol>
+</li>
+<li>contact</li>
+
+</ol>
+    
+</body>
+</html>
