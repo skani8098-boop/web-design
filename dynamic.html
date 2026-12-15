@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Changes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <p id="demo">Hello! Welcome to CSS.</p>
+
+    <script>
+        function changeText() {
+            document.getElementById("demo").innerHTML =
+            "You clicked the button!";
+        }
+    </script>
+
+</body>
+</html>

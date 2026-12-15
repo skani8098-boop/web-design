@@ -1,0 +1,29 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+
+h1 {
+    color: purple;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+/* Mouse Hover */
+
+button:hover {
+    background-color: red;
+}
+
+p {
+    font-size: 22px;
+    color: green;
+}
