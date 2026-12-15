@@ -1,0 +1,34 @@
+body {
+    background-color: #222;
+    font-family: Arial;
+}
+
+.card {
+    width: 400px;
+    background-color: white;
+    margin: 50px auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+}
+
+.content {
+    padding: 20px;
+}
+
+.content h2 {
+    color: black;
+}
+
+.content p {
+    color: gray;
+    line-height: 25px;
+}
+
+.content h4 {
+    color: gray;
+}
